@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Atlas Commerce Platform interface preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1220"/><stop offset="100%" stop-color="#152449"/>
+    </linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2563EB"/><stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="140" cy="90" r="220" fill="#2563EB" opacity="0.18"/>
+  <circle cx="1080" cy="600" r="240" fill="#06B6D4" opacity="0.15"/>
+  <rect x="80" y="70" width="1040" height="540" rx="24" fill="#0F172A" opacity="0.85" stroke="#1E293B"/>
+  <rect x="80" y="70" width="1040" height="52" rx="24" fill="#111C33"/>
+  <circle cx="112" cy="96" r="6" fill="#F87171"/><circle cx="134" cy="96" r="6" fill="#FBBF24"/><circle cx="156" cy="96" r="6" fill="#34D399"/>
+  <rect x="120" y="152" width="300" height="20" rx="10" fill="url(#ac)"/>
+  <rect x="120" y="188" width="440" height="12" rx="6" fill="#334155"/>
+  <rect x="120" y="212" width="380" height="12" rx="6" fill="#293548"/>
+  <g>
+    <rect x="120" y="262" width="290" height="300" rx="16" fill="#111C33" stroke="#1E293B"/>
+    <rect x="440" y="262" width="290" height="300" rx="16" fill="#111C33" stroke="#1E293B"/>
+    <rect x="760" y="262" width="290" height="300" rx="16" fill="#111C33" stroke="#1E293B"/>
+    <rect x="145" y="287" width="240" height="150" rx="10" fill="url(#ac)" opacity="0.4"/>
+    <rect x="465" y="287" width="240" height="150" rx="10" fill="#8B5CF6" opacity="0.35"/>
+    <rect x="785" y="287" width="240" height="150" rx="10" fill="#06B6D4" opacity="0.35"/>
+    <rect x="145" y="458" width="170" height="12" rx="6" fill="#475569"/>
+    <rect x="465" y="458" width="200" height="12" rx="6" fill="#475569"/>
+    <rect x="785" y="458" width="150" height="12" rx="6" fill="#475569"/>
+    <rect x="145" y="486" width="110" height="24" rx="12" fill="#2563EB"/>
+    <rect x="465" y="486" width="110" height="24" rx="12" fill="#2563EB"/>
+    <rect x="785" y="486" width="110" height="24" rx="12" fill="#2563EB"/>
+  </g>
+</svg>

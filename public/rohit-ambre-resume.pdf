@@ -1,0 +1,115 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 2145 >>
+stream
+BT
+/F2 22 Tf
+1 0 0 1 56 758 Tm
+(ROHIT RAMESH AMBRE) Tj
+/F2 12 Tf
+1 0 0 1 56 738 Tm
+(Software Engineer  |  Mumbai, India) Tj
+/F1 9 Tf
+1 0 0 1 56 723 Tm
+(rohit.ambre@example.com  |  github.com/roxgg2  |  linkedin.com/in/rohit-ambre-b0b518260) Tj
+/F2 12 Tf
+1 0 0 1 56 685 Tm
+(PROFILE) Tj
+/F1 10 Tf
+1 0 0 1 56 669 Tm
+(Software Engineer with 4+ years building scalable web platforms with React,) Tj
+/F1 10 Tf
+1 0 0 1 56 655 Tm
+(Next.js, TypeScript, Node.js and enterprise Drupal. Focused on performance,) Tj
+/F1 10 Tf
+1 0 0 1 56 641 Tm
+(accessibility and cloud-native delivery.) Tj
+/F2 12 Tf
+1 0 0 1 56 603 Tm
+(EXPERIENCE) Tj
+/F1 10 Tf
+1 0 0 1 56 587 Tm
+(Software Engineer - Capgemini \(2023 - Present\)) Tj
+/F1 9 Tf
+1 0 0 1 56 574 Tm
+(- Led front-end architecture for multi-market enterprise platforms.) Tj
+/F1 9 Tf
+1 0 0 1 56 561 Tm
+(- Cut Largest Contentful Paint by 58% on a flagship portal.) Tj
+/F1 9 Tf
+1 0 0 1 56 548 Tm
+(- Reduced release cycle time from 6 days to under 8 hours.) Tj
+/F1 10 Tf
+1 0 0 1 56 530 Tm
+(Associate Software Engineer - Capgemini \(2022 - 2023\)) Tj
+/F1 9 Tf
+1 0 0 1 56 517 Tm
+(- Built reusable component library adopted by 4 delivery teams.) Tj
+/F1 9 Tf
+1 0 0 1 56 504 Tm
+(- Automated migration of 12,000+ content nodes.) Tj
+/F1 10 Tf
+1 0 0 1 56 486 Tm
+(Full-Stack Developer - Freelance \(2021 - 2022\)) Tj
+/F1 9 Tf
+1 0 0 1 56 473 Tm
+(- Launched 9 production websites averaging 95+ Lighthouse performance.) Tj
+/F2 12 Tf
+1 0 0 1 56 435 Tm
+(SKILLS) Tj
+/F1 9 Tf
+1 0 0 1 56 420 Tm
+(React, Next.js, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS,) Tj
+/F1 9 Tf
+1 0 0 1 56 407 Tm
+(Node.js, Express, PHP, Drupal, MySQL, PostgreSQL, MongoDB,) Tj
+/F1 9 Tf
+1 0 0 1 56 394 Tm
+(Docker, GitHub Actions, Azure, AWS, Git, Postman, Jira.) Tj
+/F2 12 Tf
+1 0 0 1 56 356 Tm
+(EDUCATION) Tj
+/F1 10 Tf
+1 0 0 1 56 340 Tm
+(B.E. Computer Engineering - University of Mumbai \(2018 - 2022\)) Tj
+/F2 12 Tf
+1 0 0 1 56 302 Tm
+(CERTIFICATIONS) Tj
+/F1 9 Tf
+1 0 0 1 56 287 Tm
+(Azure Fundamentals \(AZ-900\), Azure Developer Associate \(AZ-204\),) Tj
+/F1 9 Tf
+1 0 0 1 56 274 Tm
+(AWS Cloud Practitioner, AWS Developer Associate, Acquia Drupal 10.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000002448 00000 n 
+0000002518 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2593
+%%EOF

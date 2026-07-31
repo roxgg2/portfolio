@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Orbit Deploy CLI terminal preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07131F"/><stop offset="100%" stop-color="#132043"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="1030" cy="560" r="230" fill="#8B5CF6" opacity="0.14"/>
+  <circle cx="180" cy="130" r="210" fill="#06B6D4" opacity="0.14"/>
+  <rect x="130" y="100" width="940" height="480" rx="22" fill="#020617" opacity="0.9" stroke="#1E293B"/>
+  <rect x="130" y="100" width="940" height="46" rx="22" fill="#0F172A"/>
+  <circle cx="164" cy="123" r="6" fill="#F87171"/><circle cx="186" cy="123" r="6" fill="#FBBF24"/><circle cx="208" cy="123" r="6" fill="#34D399"/>
+  <g font-family="ui-monospace, SFMono-Regular, monospace" font-size="22">
+    <text x="170" y="205" fill="#34D399">$ orbit deploy --env production</text>
+    <text x="170" y="248" fill="#94A3B8">→ building image  <tspan fill="#38BDF8">[cached 4/6]</tspan></text>
+    <text x="170" y="291" fill="#94A3B8">→ pushing registry  <tspan fill="#38BDF8">12.4 MB</tspan></text>
+    <text x="170" y="334" fill="#94A3B8">→ health gate  <tspan fill="#34D399">passed</tspan></text>
+    <text x="170" y="377" fill="#94A3B8">→ traffic shift  <tspan fill="#A78BFA">blue → green</tspan></text>
+    <text x="170" y="420" fill="#34D399">✓ deployed in 47s  ·  rollback ready</text>
+    <text x="170" y="478" fill="#475569">$ orbit rollback --last</text>
+  </g>
+  <rect x="170" y="500" width="360" height="10" rx="5" fill="#1E293B"/>
+  <rect x="170" y="500" width="250" height="10" rx="5" fill="#22D3EE"/>
+</svg>
