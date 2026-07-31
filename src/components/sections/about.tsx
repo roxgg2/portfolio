@@ -3,29 +3,18 @@
 import Image from "next/image";
 import { motion } from "framer-motion";
 import {
-  Award,
   Briefcase,
   CheckCircle2,
   Code2,
   Cpu,
   GraduationCap,
-  Layers,
-  Rocket,
 } from "lucide-react";
 import { SectionHeading } from "@/components/layout/section-heading";
-import { Reveal, StaggerGroup, StaggerItem } from "@/components/motion/reveal";
-import { Counter } from "@/components/motion/text-effects";
+import { Reveal } from "@/components/motion/reveal";
 import { Badge } from "@/components/ui/badge";
 import { Card } from "@/components/ui/card";
 import { coreValues } from "@/data/skills";
 import { siteConfig } from "@/data/site";
-
-const stats = [
-  { label: "API Latency Cut", value: 50, suffix: "%", Icon: Rocket },
-  { label: "Recommendation Accuracy", value: 35, suffix: "%", Icon: Layers },
-  { label: "Compute Cost Saved", value: 80, suffix: "%", Icon: Briefcase },
-  { label: "Resume\u2013Job Match", value: 92, suffix: "%", Icon: Award },
-];
 
 const expertise = [
   "Backend services and REST APIs with Python, FastAPI, Flask and Django",
@@ -129,23 +118,6 @@ export function About() {
                 from the University of Mumbai and published a research paper in IRJMETS.
               </p>
             </Reveal>
-
-            {/* Stats */}
-            <StaggerGroup className="grid grid-cols-2 gap-3 sm:grid-cols-4">
-              {stats.map(({ label, value, suffix, Icon }) => (
-                <StaggerItem key={label}>
-                  <div className="glass card-glow h-full rounded-2xl p-4 text-center transition-transform duration-300 hover:-translate-y-1">
-                    <Icon className="mx-auto mb-2 size-5 text-primary" aria-hidden="true" />
-                    <p className="text-2xl font-semibold tracking-tight">
-                      <Counter value={value} suffix={suffix} />
-                    </p>
-                    <p className="mt-0.5 text-[11px] leading-tight text-muted-foreground">
-                      {label}
-                    </p>
-                  </div>
-                </StaggerItem>
-              ))}
-            </StaggerGroup>
 
             {/* Expertise */}
             <Reveal delay={0.08}>

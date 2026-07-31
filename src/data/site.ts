@@ -87,10 +87,3 @@ export const navLinks = [
   { label: "Projects", href: "#projects" },
   { label: "Contact", href: "#contact" },
 ] as const;
-
-export const heroStats = [
-  { label: "API Latency Reduced", value: 50, suffix: "%" },
-  { label: "Recommendation Accuracy", value: 35, suffix: "%" },
-  { label: "Compute Cost Saved", value: 80, suffix: "%" },
-  { label: "Resume–Job Match", value: 92, suffix: "%" },
-] as const;
