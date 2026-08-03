@@ -11,7 +11,7 @@ export function personJsonLd() {
     name: siteConfig.name,
     alternateName: siteConfig.shortName,
     url: siteConfig.url,
-    image: `${siteConfig.url}/portrait.svg`,
+    image: `${siteConfig.url}/profile.jpg`,
     email: `mailto:${siteConfig.email}`,
     jobTitle: siteConfig.currentRole.title,
     description: siteConfig.description,

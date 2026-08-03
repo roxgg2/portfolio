@@ -185,12 +185,12 @@ export function Hero() {
               />
               <div className="glass-strong absolute inset-[3px] overflow-hidden rounded-[2.4rem]">
                 <Image
-                  src="/portrait.svg"
+                  src="/profile.jpg"
                   alt={`Portrait of ${siteConfig.name}, ${siteConfig.role}`}
                   fill
                   priority
                   sizes="(max-width: 1024px) 384px, 460px"
-                  className="object-cover"
+                  className="object-contain"
                 />
                 <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-background/95 via-background/60 to-transparent p-5 pt-14">
                   <p className="text-sm font-semibold">{siteConfig.currentRole.title}</p>

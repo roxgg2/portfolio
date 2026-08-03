@@ -115,7 +115,7 @@ npm run start
 .
 ├── public/                     # Static assets
 │   ├── projects/               # Project card images
-│   ├── portrait.svg            # Profile image
+│   ├── profile.jpg            # Profile image
 │   └── rohit-ambre-resume.pdf  # Downloadable resume
 ├── scripts/
 │   └── generate-resume-pdf.mjs # Resume PDF generator
@@ -199,7 +199,7 @@ Each entry supports `role`, `company`, `location`, `period`, `type`, `responsibi
 
 | Asset | Location | Notes |
 | --- | --- | --- |
-| Profile photo | `public/portrait.svg` | `.png`, `.jpg` and `.webp` also work — update the `src` in `hero.tsx` and `about.tsx` if you change the filename |
+| Profile photo | `public/profile.jpg` | `.png`, `.jpg` and `.webp` also work — update the `src` in `hero.tsx` and `about.tsx` if you change the filename |
 | Project images | `public/projects/` | Reference the new path in the `image` field in `src/data/projects.ts` |
 
 ### Replacing the resume

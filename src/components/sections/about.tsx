@@ -48,11 +48,11 @@ export function About() {
             <Card className="card-glow overflow-hidden border-border/70 bg-card/60 p-0 backdrop-blur">
               <div className="relative aspect-[4/3.2] w-full overflow-hidden">
                 <Image
-                  src="/portrait.svg"
+                  src="/profile.jpg"
                   alt={`${siteConfig.name} working on software architecture`}
                   fill
                   sizes="(max-width: 1024px) 100vw, 420px"
-                  className="object-cover"
+                  className="object-contain"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-card via-card/20 to-transparent" />
               </div>
