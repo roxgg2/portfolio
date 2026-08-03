@@ -10,7 +10,7 @@ export const siteConfig = {
     "Rohit Ramesh Ambre is a Software Engineer at Capgemini specialising in scalable backend services, REST APIs and microservices with Python, FastAPI, Node.js and Drupal — plus GenAI, RAG and data engineering on AWS.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://rohitambre.dev",
   locale: "en_US",
-  email: "rohit.ambre@example.com",
+  email: "rohitambre67@gmail.com",
   phone: "+91 00000 00000",
   location: "Mumbai, India",
   availability: "Open to backend, full-stack & AI engineering roles",
@@ -46,9 +46,10 @@ export const siteConfig = {
   typewriter: [
     "Software Engineer",
     "Backend & API Developer",
-    "Python + FastAPI Specialist",
-    "GenAI & RAG Engineer",
-    "Cloud & DevOps Practitioner",
+    "Data Science",
+    "Python Specialist",
+    "GenAI Engineer",
+    "Cloud & DevOps",
   ],
 } as const;
 
@@ -74,9 +75,9 @@ export const socialLinks: SocialLink[] = [
   },
   {
     label: "Email",
-    href: "mailto:rohit.ambre@example.com",
+    href: "mailto:rohitambre67@gmail.com",
     icon: "mail",
-    handle: "rohit.ambre@example.com",
+    handle: "rohitambre67@gmail.com",
   },
 ];
 

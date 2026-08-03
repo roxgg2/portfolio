@@ -189,25 +189,25 @@ export const skills: Skill[] = [
   },
 ];
 
-export const coreValues = [
-  {
-    title: "Measure before optimising",
-    description:
-      "Profile the bottleneck first — latency, query plans and payload size — then change exactly what the data points to.",
-  },
-  {
-    title: "Design for the on-call engineer",
-    description:
-      "Clear contracts, structured logging and reproducible containers so production incidents resolve in minutes, not hours.",
-  },
-  {
-    title: "Ship AI that is grounded",
-    description:
-      "Retrieval, evaluation and guardrails around every model call so results stay accurate, explainable and affordable.",
-  },
-  {
-    title: "Automate the repeatable",
-    description:
-      "Shell scripts, CI/CD pipelines and metadata-driven transformations replace manual, error-prone steps.",
-  },
-];
+// export const coreValues = [
+//   {
+//     title: "Measure before optimising",
+//     description:
+//       "Profile the bottleneck first — latency, query plans and payload size — then change exactly what the data points to.",
+//   },
+//   {
+//     title: "Design for the on-call engineer",
+//     description:
+//       "Clear contracts, structured logging and reproducible containers so production incidents resolve in minutes, not hours.",
+//   },
+//   {
+//     title: "Ship AI that is grounded",
+//     description:
+//       "Retrieval, evaluation and guardrails around every model call so results stay accurate, explainable and affordable.",
+//   },
+//   {
+//     title: "Automate the repeatable",
+//     description:
+//       "Shell scripts, CI/CD pipelines and metadata-driven transformations replace manual, error-prone steps.",
+//   },
+// ];

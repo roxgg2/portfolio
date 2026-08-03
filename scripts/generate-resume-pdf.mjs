@@ -14,7 +14,7 @@ const outPath = join(__dirname, "..", "public", "rohit-ambre-resume.pdf");
 const lines = [
   ["ROHIT RAMESH AMBRE", 22, 0],
   ["Software Engineer  |  Mumbai, India", 12, 8],
-  ["rohit.ambre@example.com  |  github.com/roxgg2  |  linkedin.com/in/rohit-ambre-b0b518260", 9, 6],
+  ["rohitambre67@gmail.com  |  github.com/roxgg2  |  linkedin.com/in/rohit-ambre-b0b518260", 9, 6],
   ["", 10, 6],
   ["PROFILE", 12, 10],
   ["Software Engineer with 4+ years building scalable web platforms with React,", 10, 6],

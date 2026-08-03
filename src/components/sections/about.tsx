@@ -13,7 +13,7 @@ import { SectionHeading } from "@/components/layout/section-heading";
 import { Reveal } from "@/components/motion/reveal";
 import { Badge } from "@/components/ui/badge";
 import { Card } from "@/components/ui/card";
-import { coreValues } from "@/data/skills";
+// import { coreValues } from "@/data/skills";
 import { siteConfig } from "@/data/site";
 
 const expertise = [
@@ -146,11 +146,11 @@ export function About() {
 
             {/* Values */}
             <Reveal delay={0.1}>
-              <h3 className="mb-4 text-sm font-semibold uppercase tracking-[0.16em] text-muted-foreground">
+              {/* <h3 className="mb-4 text-sm font-semibold uppercase tracking-[0.16em] text-muted-foreground">
                 What I value
               </h3>
-              <div className="grid gap-3 sm:grid-cols-2">
-                {coreValues.map((value) => (
+              <div className="grid gap-3 sm:grid-cols-2"> */}
+                {/* {coreValues.map((value) => (
                   <div
                     key={value.title}
                     className="group rounded-2xl border border-border bg-card/50 p-4 transition-colors hover:border-primary/40"
@@ -162,8 +162,8 @@ export function About() {
                       {value.description}
                     </p>
                   </div>
-                ))}
-              </div>
+                ))} */}
+              {/* </div> */}
             </Reveal>
           </div>
         </div>
